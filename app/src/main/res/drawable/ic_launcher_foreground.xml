@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- White checklist: a clipboard with a check mark and two lines -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,32h28a4,4 0,0 1,4 4v38a4,4 0,0 1,-4 4h-28a4,4 0,0 1,-4 -4v-38a4,4 0,0 1,4 -4z" />
+    <path
+        android:fillColor="#3355D6"
+        android:pathData="M41.5,46.5l3,-3 3.5,3.5 7,-7 3,3 -10,10z" />
+    <path
+        android:fillColor="#3355D6"
+        android:pathData="M42,58h24v4h-24zM42,66h16v4h-16z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M47,28h14a2,2 0,0 1,2 2v4h-18v-4a2,2 0,0 1,2 -2z" />
+</vector>

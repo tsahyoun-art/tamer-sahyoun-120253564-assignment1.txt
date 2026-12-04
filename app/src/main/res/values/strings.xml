@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">Tasky</string>
+    <string name="add_task">Add Task</string>
+    <string name="new_task">New Task</string>
+    <string name="task_image">Task image</string>
+    <string name="pick_image">Tap to add an image</string>
+    <string name="change_image">Tap to change the image</string>
+    <string name="hint_title">Task title</string>
+    <string name="hint_location">Location</string>
+    <string name="status">Status</string>
+    <string name="status_pending">Pending</string>
+    <string name="status_in_progress">In Progress</string>
+    <string name="status_completed">Completed</string>
+    <string name="save_task">Save Task</string>
+    <string name="task_saved">Task saved</string>
+    <string name="task_deleted">Task deleted</string>
+    <string name="undo">Undo</string>
+    <string name="error_required">This field is required</string>
+    <string name="error_image">Could not save the image, please try another one</string>
+    <string name="empty_title">No tasks yet</string>
+    <string name="empty_message">Tap \"Add Task\" to create your first task.\nTap a status to change it, long-press a task to delete it.</string>
+    <string name="delete_title">Delete task?</string>
+    <string name="delete_message">\"%1$s\" will be deleted.</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+    <plurals name="task_count">
+        <item quantity="one">%d task</item>
+        <item quantity="other">%d tasks</item>
+    </plurals>
+</resources>

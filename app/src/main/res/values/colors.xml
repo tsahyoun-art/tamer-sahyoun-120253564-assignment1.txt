@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#3355D6</color>
+    <color name="primary_dark">#2340AE</color>
+    <color name="screen_background">#F4F6FB</color>
+    <color name="image_background">#E3E8F5</color>
+    <color name="text_primary">#1B1F2A</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="status_pending">#F59E0B</color>
+    <color name="status_in_progress">#3B82F6</color>
+    <color name="status_completed">#10B981</color>
+    <color name="hint_background">#99000000</color>
+</resources>
